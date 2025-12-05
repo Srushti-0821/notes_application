@@ -1,0 +1,10 @@
+//user => email, password , create-At , name
+//notes => title, description, create-At, images, userID
+
+
+
+USER JB REGISTER HOTA HAI TB "NAME" , "EMAIL" & "PASSWORD" KI FIELDS HAI, 
+
+USER LOGIN : http://localhost:7000/api/user/signIn (USING GET METHOD) AUR JB USER SIGNIN HO TB "EMAIL" & "PASSWORD" KI FIELDS HAI, 
+
+CREATE NOTE : http://localhost:7000/api/notes/create (USINF POST METHOD) JB USER LOGIN HOTA HAI TB HI NOTES CREATE HOTI HAI , TB USME "TITLE" & "CONTENT" HAI "IMAGE" BY DEFAULT HAI
